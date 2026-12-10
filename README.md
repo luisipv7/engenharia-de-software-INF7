@@ -14,11 +14,6 @@ Cascata (degraus com água e o custo de uma mudança tardia), incremental (préd
 **Aula 11 – Máquina de teste de limites** (`index.html?aula=11`)
 Os 8 casos de teste do login da apostila (CT-01 a CT-08). O aluno preenche o resultado **esperado**, roda a esteira (portões: campos obrigatórios → tamanho 8 a 20 → autenticação) e compara com o **obtido**, que reproduz os resultados simulados da planilha `Modelos_INF7.xlsx`. O CT-08 (21 caracteres) revela o defeito de valor-limite (`> 21` no lugar de `> 20`). Depois, o aluno aplica a correção e roda o teste de regressão. A matriz pode ser baixada em CSV para colar na planilha.
 
-## Usar e publicar
-
-- Offline: abra `index.html` com dois cliques (Chrome, Edge ou Firefox atualizados, com WebGL).
-- GitHub Pages: envie todo o conteúdo desta pasta para um repositório e ative *Settings → Pages → Deploy from a branch (main, /root)*.
-- Links para os slides: `index.html?aula=13`, `?aula=04`, `?aula=11`.
 
 ## Editar
 
