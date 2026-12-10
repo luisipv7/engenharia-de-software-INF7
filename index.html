@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INF7 Lab 3D – Engenharia de Software</title>
+  <meta name="description" content="Atividades 3D de Engenharia de Software: metrô do Git, modelos de processo e máquina de teste de limites.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/inf7lab.css">
+</head>
+<body data-aula="inicio">
+  <header id="top">
+    <div class="brand">🧪 INF7 <b>Lab 3D</b></div>
+    <nav id="tabs">
+      <button data-go="inicio">🏠 Início</button>
+      <button data-go="04">🌊 04 Modelos de processo</button>
+      <button data-go="11">🏭 11 Teste de limites</button>
+      <button data-go="13">🚇 13 Metrô do Git</button>
+    </nav>
+    <button id="btnHelp" title="Ajuda">❔</button>
+  </header>
+  <main id="wrap">
+    <aside id="panel"></aside>
+    <section id="stage">
+      <div id="view">
+        <button id="btnCam" title="Reenquadrar a cena">🎥</button>
+        <div id="tip" hidden></div>
+      </div>
+      <div id="term">
+        <div id="termOut"></div>
+        <div class="tin"><span id="prompt">PS C:\Laboratorio&gt;</span><input id="termIn" autocomplete="off" spellcheck="false" aria-label="Terminal"></div>
+      </div>
+    </section>
+  </main>
+  <div id="toasts"></div>
+  <div id="modal" hidden></div>
+  <div id="loading"><div class="box"><div class="spin"></div>Carregando o laboratório 3D…</div></div>
+  <noscript>Este laboratório precisa de JavaScript ativado.</noscript>
+  <script src="dados.js"></script>
+  <script src="js/inf7lab.min.js"></script>
+</body>
+</html>
